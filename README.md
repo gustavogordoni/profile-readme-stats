@@ -8,12 +8,12 @@
 
 - 🗓️ Conta criada há: **3 anos**
 - 🧵 Issues abertas: **0**
-- 🔀 Pull Requests abertos: **18**
+- 🔀 Pull Requests abertos: **19**
 - 👀 Code Reviews feitos: **0**
 - 🧬 Commits feitos: **925**
 - 📦 Gists públicos: **0**
 - 📚 Repositórios totais: **46**
-- 🤝 Repositórios que contribui: **1**
+- 🤝 Repositórios que contribui: **2**
 - ⭐ Estrelas recebidas: **7**
 
 ---
